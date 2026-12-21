@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Trusted-FL for harmful algal bloom forecasting: core code"
+authors:
+  - family-names: Loussaief
+    given-names: Abir
+  - family-names: Ktari
+    given-names: Raïda
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/USER/trusted-fl-hab"
