@@ -1,11 +1,4 @@
-"""Reproduce the baseline comparisons of the article.
 
-    python scripts/run_experiments.py --exp paradigms     # persistence, climatology, local, centralized, FedAvg, FedYogi
-    python scripts/run_experiments.py --exp aggregators   # the eight aggregation strategies
-    python scripts/run_experiments.py --exp inputs        # with and without past bloom values
-
-Results are written to results/<exp>_errors.csv and results/<exp>_events.csv (one row per client, model and run).
-"""
 import argparse
 import os
 import sys
