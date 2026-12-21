@@ -1,4 +1,4 @@
-"""LSTM forecaster: a client-specific input adapter followed by a shared LSTM."""
+
 import numpy as np
 import torch
 import torch.nn as nn
