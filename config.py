@@ -1,4 +1,3 @@
-"""Settings used in the article."""
 
 WINDOW = 14          # past sampling dates used as input
 EMB, HID, DROP = 32, 64, 0.3
