@@ -1,4 +1,4 @@
-"""Loading and preprocessing of one client's records."""
+
 import os
 
 import numpy as np
