@@ -1,8 +1,4 @@
-"""Build the three French client files from the original SEANOE dataset (https://doi.org/10.17882/75706).
 
-Download 76945.csv (environmental data) and 76948.csv (phytoplankton abundances) into data/, then run:
-    python scripts/prepare_seanoe.py
-"""
 import os
 import sys
 
